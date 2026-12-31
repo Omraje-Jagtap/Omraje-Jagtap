@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a learner-first developer building AI/ML expertise from the ground up — logic and problem-solving first, frameworks second. I'm pursuing an engineering education with a path toward a bachelor's degree, and I use tools like **ChatGPT**, **Gemini**, **Claude**, **Cursor**, and **Microsoft Copilot** deliberately: as accelerators for understanding, not replacements for it.
+I'm a learner-first developer building AI/ML expertise from the ground up — logic and problem-solving first, frameworks second. I'm pursuing an engineering education with a path toward a bachelor's degree, and I use tools like **ChatGPT**, **Gemini**, **Claude**, **Cursor**, and **Antigravity** deliberately: as accelerators for understanding, not replacements for it.
 
 Right now I'm working in **Data Analytics and SQL**, turning raw data into insight — the step that sits between solid programming fundamentals and machine learning. My long-term goal is to build intelligent systems, and I believe that goal is best served by mastering how things actually work before reaching for the tools that abstract them away.
 
